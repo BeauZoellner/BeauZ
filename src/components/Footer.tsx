@@ -19,7 +19,7 @@ export default function Footer() {
             Premium wholesale cannabis for licensed Oklahoma dispensaries. Hand-selected strains, craft-grown flower.
           </p>
           <div style={{ marginTop: "16px", display: "flex", flexDirection: "column", gap: "8px" }}>
-            <a href="tel:918-864-4444" style={{ fontSize: "14px", color: "#888" }}>📞 (918) 864-4444</a>
+            <a href="tel:918-896-4444" style={{ fontSize: "14px", color: "#888" }}>📞 (918) 896-4444</a>
             <a href="mailto:admin@terpbunny.com" style={{ fontSize: "14px", color: "#888" }}>✉️ admin@terpbunny.com</a>
           </div>
         </div>
